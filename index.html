@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casino</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game">
+    <h1>🎰 CASINO 🎰</h1>
+    <p id="hello">Привіт!</p>
+
+    
+    <div class="panel">
+      <div class="box">
+        <span class="label">Рахунок</span>
+        <span class="value gold" id="balance">500 ₴</span>
+      </div>
+
+      <div class="box">
+        <span class="label">Ставка</span>
+        <div class="bet-row">
+          <button class="small" id="betMinus">−</button>
+          <span class="value" id="bet">10</span>
+          <button class="small" id="betPlus">+</button>
+        </div>
+      </div>
+
+      <div class="box">
+        <span class="label">Вийграш</span>
+        <span class="value" id="lastWin">0</span>
+      </div>
+    </div>
+
+
+    <div class="machine">
+      <div class="reel"><div class="strip"></div></div>
+      <div class="reel"><div class="strip"></div></div>
+      <div class="reel"><div class="strip"></div></div>
+      <div class="payline"></div>
+    </div>
+
+    <p id="message">Обери ставку і крути!</p>
+
+    <div class="buttons">
+      <button id="spinBtn" class="spin">КРУТИТИ</button>
+      <button id="resetBtn" class="spin hidden">Почати знову</button>
+    </div>
+
+    <p class="note" id="note"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

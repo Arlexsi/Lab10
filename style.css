@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  color: #e3e9f3;
+  background: #0f1729;
+}
+
+.game {
+  width: 100%;
+  max-width: 440px;
+  padding: 16px;
+  text-align: center;
+  background: #172138;
+  border-radius: 14px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+#hello {
+  margin: 8px 0 12px;
+}
+
+
+.panel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.box {
+  padding: 8px 4px;
+  background: #0b1220;
+  border: 1px solid #2c3a5c;
+  border-radius: 8px;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  color: #8fa3c7;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.gold {
+  color: #e0b050;
+}
+
+.bet-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+/*слоти*/
+.machine {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: #0b1220;
+  border: 1px solid #2c3a5c;
+  border-radius: 8px;
+}
+
+.reel {
+  position: relative;
+  flex: 1;
+  aspect-ratio: 1 / 2.4;
+  overflow: hidden;
+  background: #1f2c4a;
+  border-radius: 6px;
+}
+
+.strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.strip.blur {
+  filter: blur(1.5px);
+}
+
+.sym {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: clamp(30px, 11vw, 46px);
+}
+
+.sym.win {
+  background: #5a4a1a;
+}
+
+/* лінія */
+.payline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 2px solid #d6283a;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* кнопки  */
+button {
+  padding: 10px 14px;
+  font-size: 15px;
+  color: #ffffff;
+  background: #243457;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:hover {
+  background: #2f4372;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button.small {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+button.spin {
+  width: 100%;
+  padding: 14px;
+  font-size: 20px;
+  font-weight: bold;
+  background: #d6283a;
+}
+
+button.spin:hover {
+  background: #b81f30;
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  min-height: 24px;
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+.note {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #8fa3c7;
+}
+
+/*  адаптивність */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 20px;
+  }
+  .value {
+    font-size: 16px;
+  }
+  button.spin {
+    font-size: 18px;
+  }
+}
