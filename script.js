@@ -2,14 +2,14 @@
 let payouts = { "⭐": 8, "🌙": 12, "🔮": 16, "💎": 20 };
 let pictures = Object.keys(payouts);
 
-let balance = 500;    // гривні
-let bet = 10;         // ставка (10 - 100)
+let balance = 500;  
+let bet = 10;         
 let spinning = false;
 let player = "";
-let current = [];     // що зараз видно на барабанах
+let current = [];    
 
-let rows = 26;                          // скільки картинок у стрічці барабана
-let end = ((rows - 3) / rows) * 100;    // на скільки % зсунути стрічку
+let rows = 26;                   
+let end = ((rows - 3) / rows) * 100;
 
 
 function $(id) {
@@ -27,20 +27,16 @@ let betPlus = $("betPlus");
 
 //імя
 function askName() {
-  let text = prompt("Введіть ваше ім'я (2-15 літер):");
-  while (text !== null && !/^[A-Za-zА-Яа-яІіЇїЄєҐґ' -]{2,15}$/.test(text.trim())) {
-    text = prompt("Помилка! Лише літери, від 2 до 15 символів. Спробуйте ще раз:");
-  }
-  if (text === null) {
+  let text = prompt("Введіть ваше ім'я:");
+
+  if (text === null || text.trim() === "") {
     return "Гостя";
   }
+
   return text.trim();
 }
 
 
-
-
-// ---------- картинки ----------
 
 function pick(a, b) {
   let p = pictures[Math.floor(Math.random() * pictures.length)];
